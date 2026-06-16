@@ -1,0 +1,6 @@
+Quarterly Operations Memo
+
+This quarter the operations team focused on reducing manual data entry. We introduced an automated pipeline that reads incoming spreadsheets, cleans them, and produces a standard report. The pipeline cut routine processing time significantly and reduced formatting errors.
+
+Key points:
+The sales team will adopt the new export format starting next month. Support tickets related to broken files dropped after the rollout. Engineering will add a dashboard so managers can track progress weekly. Our next goal is to connect an AI assistant that can answer questions about uploaded documents and summarize long reports automatically.

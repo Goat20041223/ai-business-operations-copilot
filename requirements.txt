@@ -1,0 +1,20 @@
+# Core app
+streamlit>=1.30
+pandas>=2.0
+matplotlib>=3.7
+
+# File reading
+pdfplumber>=0.10        # PDF text extraction
+openpyxl>=3.1           # read/write .xlsx
+
+# Sample data generator (optional, used by tools_make_samples.py)
+reportlab>=4.0
+
+# SQLite is part of the Python standard library - nothing to install.
+
+# --- Optional: real AI model ---
+# No extra package needed. The app calls an OpenAI-compatible HTTP endpoint
+# using Python's built-in urllib when AI_API_KEY is set. See README.
+
+# --- Optional alternative PDF reader ---
+# PyMuPDF>=1.23         # swap into ai_copilot/extract.py if you prefer "fitz"

@@ -1,0 +1,8 @@
+Order ID ,Customer Name,Region,Amount,Status,Notes
+1001, Alice Brown ,north,"$1,200",Paid,
+1002,Bob Lee,South,950,paid,
+1002,Bob Lee,South,950,paid,
+1003,Carla Diaz,North,"$2,500",Pending,
+1004,  Dan Kim,west,,Pending,
+,,,,,
+1005,Eve Stone,East,"1,750",Paid,
